@@ -1,0 +1,31 @@
+{
+  "name": "Subastas",
+  "description": "Puja en vivo con ofertas y cuenta atrás compartidas.",
+  "keywords": [
+    "relay",
+    "puja",
+    "tiempo-real"
+  ],
+  "website": "https://io.coderic.net/subastas/",
+  "repository": "https://github.com/Coderic/subastas",
+  "success_url": "/",
+  "env": {
+    "VITE_RELAY_URL": {
+      "description": "URL del gateway Relay. La demo la lee al construir el cliente.",
+      "value": "wss://demo.relay.coderic.net",
+      "required": false
+    }
+  },
+  "formation": {
+    "web": {
+      "quantity": 1,
+      "size": "basic"
+    }
+  },
+  "buildpacks": [
+    {
+      "url": "heroku/nodejs"
+    }
+  ],
+  "stack": "heroku-24"
+}
